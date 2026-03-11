@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tokyo Flight Simulator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <div id="ui-container">
+        <div id="menu">
+            <h1>東京フライトシミュレーター</h1>
+            <p>機体を選択してください:</p>
+            <div class="plane-selection">
+                <button class="plane-btn selected" data-type="jet">ジェット機</button>
+                <button class="plane-btn" data-type="propeller">プロペラ機</button>
+                <button class="plane-btn" data-type="glider">グライダー</button>
+            </div>
+            <div class="instructions">
+                <p><strong>操作方法:</strong></p>
+                <ul>
+                    <li>トラックパッド（マウス）移動: 機体の傾き（ピッチ・ロール）</li>
+                    <li>2本指スクロール（ホイール）: 速度調整（スロットル）</li>
+                </ul>
+            </div>
+            <button id="start-btn">スタート</button>
+        </div>
+        <div id="hud" class="hidden">
+            <div class="hud-item">Speed: <span id="speed-display">0</span> km/h</div>
+            <div class="hud-item">Altitude: <span id="altitude-display">0</span> m</div>
+            <div class="hud-item">Throttle: <span id="throttle-display">0</span>%</div>
+            <div class="crosshair">+</div>
+        </div>
+    </div>
+    <div id="canvas-container"></div>
+    <script src="app.js"></script>
+</body>
+</html>
